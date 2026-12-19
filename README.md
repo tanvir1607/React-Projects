@@ -3,7 +3,10 @@
 A collection of projects built with **React.js** to practice and improve my frontend development skills.
 
 ## 🚀 Live Demo
-[01-Counter](https://react-projects-tan-five.vercel.app/)
+
+<a href="https://react-projects-tan-five.vercel.app/" target="_blank">
+    01 - Counter
+</a>
 
 ## 🛠️ Technologies
 - React.js
@@ -13,5 +16,5 @@ A collection of projects built with **React.js** to practice and improve my fron
 - Vite
 
 ## 📌 Purpose
-Learning React through hands-on projects and exploring modern frontend development concepts.
 
+Learning React through hands-on projects and exploring modern frontend development concepts.
