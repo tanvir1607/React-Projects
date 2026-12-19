@@ -4,9 +4,7 @@ A collection of projects built with **React.js** to practice and improve my fron
 
 ## 🚀 Live Demo
 
-<a href="https://react-projects-tan-five.vercel.app/" target="_blank">
-    01 - Counter
-</a>
+<a href="https://react-projects-tan-five.vercel.app/" target="_blank" rel="noopener noreferrer">01 - Counter</a>
 
 ## 🛠️ Technologies
 - React.js
